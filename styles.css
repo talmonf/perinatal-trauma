@@ -259,6 +259,10 @@ html:not([lang="he"]) .i18n-he {
   white-space: nowrap;
 }
 
+.he-mobile-break {
+  display: none;
+}
+
 .ltr {
   unicode-bidi: isolate;
   direction: ltr;
@@ -376,8 +380,17 @@ html:not([lang="he"]) .i18n-he {
     margin-inline: auto;
   }
 
+  html[lang="he"] .he-mobile-break {
+    display: block;
+  }
+
+  html[lang="he"] .hero h1 {
+    font-size: 6vw;
+    white-space: nowrap;
+  }
+
   html[lang="he"] .hero-copy {
-    margin-top: 4.25rem;
+    margin-top: 3rem;
   }
 }
 
