@@ -259,7 +259,9 @@ html:not([lang="he"]) .i18n-he {
   white-space: nowrap;
 }
 
-.he-mobile-break {
+.he-mobile-break,
+.he-phone-break,
+.en-desktop-break {
   display: none;
 }
 
@@ -380,17 +382,18 @@ html:not([lang="he"]) .i18n-he {
     margin-inline: auto;
   }
 
-  html[lang="he"] .he-mobile-break {
+  html[lang="he"] .he-mobile-break,
+  html[lang="he"] .he-phone-break {
     display: block;
   }
 
   html[lang="he"] .hero h1 {
-    font-size: 6vw;
-    white-space: nowrap;
+    font-size: clamp(26px, 4vw, 42px);
+    line-height: 1.2;
   }
 
   html[lang="he"] .hero-copy {
-    margin-top: 3rem;
+    margin-top: 4rem;
   }
 }
 
@@ -535,7 +538,20 @@ html:not([lang="he"]) .i18n-he {
     top: 50%;
     inset-inline-end: max(2.5rem, calc((100% - 1180px) / 2));
     width: min(320px, 26vw);
-    transform: translateY(-50%);
+    transform: translateY(calc(-50% - 9.5rem));
+  }
+
+  .en-desktop-break,
+  html[lang="he"] .he-mobile-break {
+    display: block;
+  }
+
+  .en-desktop-space {
+    display: none;
+  }
+
+  html[lang="he"] .hero-copy {
+    transform: translateY(1.15rem);
   }
 
   .hero-media img {
