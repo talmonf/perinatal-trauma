@@ -387,6 +387,10 @@ html:not([lang="he"]) .i18n-he {
     display: block;
   }
 
+  html[lang="he"] .he-phone-space {
+    display: none;
+  }
+
   html[lang="he"] .hero h1 {
     font-size: clamp(26px, 4vw, 42px);
     line-height: 1.2;
