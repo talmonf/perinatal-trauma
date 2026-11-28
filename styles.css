@@ -412,7 +412,7 @@ html:not([lang="he"]) .i18n-he {
   max-width: none;
   object-fit: cover;
   object-position: center 30%;
-  opacity: 0.34;
+  opacity: 0.18;
 }
 
 .card-focus > :not(.card-bg) {
