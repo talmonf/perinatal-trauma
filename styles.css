@@ -375,6 +375,10 @@ html:not([lang="he"]) .i18n-he {
     margin-top: 0;
     margin-inline: auto;
   }
+
+  html[lang="he"] .hero-copy {
+    margin-top: 4.25rem;
+  }
 }
 
 .cards {
